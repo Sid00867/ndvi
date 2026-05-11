@@ -1,0 +1,48 @@
+{
+  "completed": 5,
+  "failed": 0,
+  "run_timestamp": "2026-05-11T14:12:56.691565+00:00",
+  "tiles": {
+    "155": {
+      "completed_at": "2026-05-11T14:15:12.368693+00:00",
+      "last_error": null,
+      "retries": 0,
+      "status": "COMPLETED",
+      "submitted_at": "2026-05-11T14:13:01.323633+00:00",
+      "tile_id": 155
+    },
+    "201": {
+      "completed_at": "2026-05-11T14:15:46.353096+00:00",
+      "last_error": null,
+      "retries": 0,
+      "status": "COMPLETED",
+      "submitted_at": "2026-05-11T14:13:03.811009+00:00",
+      "tile_id": 201
+    },
+    "310": {
+      "completed_at": "2026-05-11T14:16:17.553779+00:00",
+      "last_error": null,
+      "retries": 0,
+      "status": "COMPLETED",
+      "submitted_at": "2026-05-11T14:13:05.370614+00:00",
+      "tile_id": 310
+    },
+    "42": {
+      "completed_at": "2026-05-11T14:14:19.512180+00:00",
+      "last_error": null,
+      "retries": 0,
+      "status": "COMPLETED",
+      "submitted_at": "2026-05-11T14:12:58.226443+00:00",
+      "tile_id": 42
+    },
+    "87": {
+      "completed_at": "2026-05-11T14:14:01.921778+00:00",
+      "last_error": null,
+      "retries": 0,
+      "status": "COMPLETED",
+      "submitted_at": "2026-05-11T14:12:59.788847+00:00",
+      "tile_id": 87
+    }
+  },
+  "total_tiles": 5
+}

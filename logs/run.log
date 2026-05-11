@@ -1,0 +1,21 @@
+2026-05-10 22:50:33,465 INFO src.grid.boundary - Loading India boundary from C:\Users\Siddharth\Documents\Codex\2026-05-10\you-are-an-expert-python-engineer\ndvi-framework\data\boundaries\Indian_states.shp
+2026-05-10 22:50:35,858 INFO src.grid.tiler - Generating 1.000 degree fishnet over bounds 68.000, 6.000, 98.000, 38.000
+2026-05-10 22:50:39,114 INFO src.postprocess.visualize - Saved tile grid plot to C:\Users\Siddharth\Documents\Codex\2026-05-10\you-are-an-expert-python-engineer\ndvi-framework\data\outputs\tile_grid.png
+2026-05-11 19:42:55,176 INFO src.gee.auth - Initialized Google Earth Engine project ndvi-internship
+2026-05-11 19:42:55,178 INFO src.grid.boundary - Loading India boundary from C:\Users\Siddharth\Documents\Codex\2026-05-10\you-are-an-expert-python-engineer\ndvi-framework\data\boundaries\Indian_states.shp
+2026-05-11 19:42:56,446 INFO src.grid.tiler - Generating 1.000 degree fishnet over bounds 68.000, 6.000, 98.000, 38.000
+2026-05-11 19:42:56,679 INFO src.orchestrator - Generated 394 intersecting India tiles.
+2026-05-11 19:42:56,686 INFO src.orchestrator - Selected 5 tiles for processing.
+2026-05-11 19:42:58,226 INFO src.gee.task_manager - Submitted tile 42 export task.
+2026-05-11 19:42:59,789 INFO src.gee.task_manager - Submitted tile 87 export task.
+2026-05-11 19:43:01,323 INFO src.gee.task_manager - Submitted tile 155 export task.
+2026-05-11 19:43:03,811 INFO src.gee.task_manager - Submitted tile 201 export task.
+2026-05-11 19:43:05,370 INFO src.gee.task_manager - Submitted tile 310 export task.
+2026-05-11 19:44:01,921 INFO src.gee.task_manager - Tile 87 export completed.
+2026-05-11 19:44:19,513 INFO src.gee.task_manager - Tile 42 export completed.
+2026-05-11 19:45:12,368 INFO src.gee.task_manager - Tile 155 export completed.
+2026-05-11 19:45:46,353 INFO src.gee.task_manager - Tile 201 export completed.
+2026-05-11 19:46:17,553 INFO src.gee.task_manager - Tile 310 export completed.
+2026-05-11 19:46:17,559 WARNING src.orchestrator - No local GeoTIFFs found in C:\Users\Siddharth\Documents\Codex\2026-05-10\you-are-an-expert-python-engineer\ndvi-framework\data\outputs\geotiffs. GEE Drive exports must be downloaded or synced here before PNG/statistics post-processing can run.
+2026-05-11 19:46:19,093 INFO src.postprocess.visualize - Saved tile grid plot to C:\Users\Siddharth\Documents\Codex\2026-05-10\you-are-an-expert-python-engineer\ndvi-framework\data\outputs\tile_grid.png
+2026-05-11 19:46:19,093 INFO src.orchestrator - Pipeline complete. 5 tiles processed. See manifests/ for details.

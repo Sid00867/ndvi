@@ -1,0 +1,1 @@
+"""NDVI mapping framework package."""

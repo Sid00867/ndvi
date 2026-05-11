@@ -1,0 +1,38 @@
+gee:
+  project_id: "ndvi-internship"
+  export_folder: "ndvi_outputs"
+
+sentinel:
+  collection: "COPERNICUS/S2_SR_HARMONIZED"
+  date_start: "2023-11-01"
+  date_end: "2024-02-28"
+  cloud_threshold: 20
+
+grid:
+  tile_size_deg: 1.0
+  sample_tile_indices: [42, 87, 155, 201, 310]
+
+processing:
+  scale_m: 100
+  max_pixels: 1e9
+
+task_manager:
+  poll_interval_sec: 15
+  max_retries: 3
+  batch_size: 5
+  submission_delay_sec: 1
+  retry_backoff_base_sec: 2
+  retry_backoff_max_sec: 60
+  timeout_sec: 3600
+
+data:
+  boundary_path: "data/boundaries/Indian_states.shp"
+
+output:
+  geotiff_dir: "data/outputs/geotiffs"
+  png_dir: "data/outputs/pngs"
+  manifest_path: "manifests/run_manifest.json"
+  grid_plot_path: "data/outputs/tile_grid.png"
+  stats_csv_path: "data/outputs/ndvi_stats.csv"
+  histogram_path: "data/outputs/ndvi_histogram.png"
+  log_path: "logs/run.log"
